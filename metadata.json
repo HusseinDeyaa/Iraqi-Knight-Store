@@ -1,0 +1,6 @@
+{
+  "name": "الفارس العراقي",
+  "description": "تطبيق أندرويد أصيل لمدونة ومتجر الفارس العراقي (iraqiknightstore.blogspot.com) مع قراءة دون اتصال وبحث وتصنيفات ومحفوظات وتصفح مباشر.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
